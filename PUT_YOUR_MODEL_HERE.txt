@@ -1,0 +1,3 @@
+Save your SolidWorks export here as robot.glb (preferred), robot.gltf, robot.obj or robot.stl.
+The 3D viewer on the website loads it automatically when the site is served (GitHub Pages or a local server).
+Keep the file below ~25 MB for fast loading (GitHub blocks files over 100 MB).
